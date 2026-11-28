@@ -1,12 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T11:29:39+08:00",
+  "updatedAt": "2026-11-28T23:00:42+08:00",
   "categories": [
     {
       "id": "ai",
       "name": {
         "zh-CN": "AI 工具",
         "en": "AI Tools"
+      }
+    },
+    {
+      "id": "writing",
+      "name": {
+        "zh-CN": "写作与排版",
+        "en": "Writing & Formatting"
+      }
+    },
+    {
+      "id": "creation",
+      "name": {
+        "zh-CN": "图文创作",
+        "en": "Visual Creation"
+      }
+    },
+    {
+      "id": "distribution",
+      "name": {
+        "zh-CN": "发布与同步",
+        "en": "Publishing & Sync"
+      }
+    },
+    {
+      "id": "research",
+      "name": {
+        "zh-CN": "内容研究",
+        "en": "Content Research"
       }
     }
   ],
@@ -81,6 +109,265 @@
         "size": 8571562,
         "sha256": "da0212ad4167260aff1b91149fcde9b9da0a2c2adc001e6c4b9d3740cc792ea5",
         "path": "packages/huwen.gemini-relay/0.2.2/gemini-relay.zip"
+      }
+    },
+    {
+      "id": "huwen.multi-platform-repurpose",
+      "version": "1.0.0",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "一稿拆四端改写器",
+        "en": "Four-Platform Repurpose Studio"
+      },
+      "description": "把一篇主稿一键流式拆成微信公众号、今日头条长文、小红书笔记和 1–3 条微头条草稿，并支持直接写入狐文内容库。",
+      "author": "狐文",
+      "category": "writing",
+      "surfaces": [
+        "article-tools",
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "将同一篇稿件改写为公众号、知乎、小红书和头条版本。",
+      "actions": [
+        {
+          "id": "repurpose-article",
+          "surface": "article-tools",
+          "name": {
+            "zh-CN": "一稿拆四端",
+            "en": "Repurpose to 4 Platforms"
+          }
+        },
+        {
+          "id": "repurpose-workspace",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "一稿拆四端工作台",
+            "en": "Four-Platform Repurpose Workspace"
+          }
+        }
+      ],
+      "package": {
+        "size": 71149,
+        "sha256": "79651cb7292c9f1d475693b9e19a4b44e722f1866015e21c67700a7143ccb576",
+        "path": "packages/huwen.multi-platform-repurpose/1.0.0/multi-platform-repurpose.zip"
+      }
+    },
+    {
+      "id": "huwen.platform-preflight",
+      "version": "1.0.0",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "四平台排版与发布预检",
+        "en": "Four-Platform Formatter & Preflight"
+      },
+      "description": "针对公众号、头条长文、微头条和小红书执行标题/字数/话题/残留话术体检，支持公众号外链转脚注与内联主题排版、微头条纯文本化及导出。",
+      "author": "狐文",
+      "category": "writing",
+      "surfaces": [
+        "article-tools",
+        "article-export",
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "检查四个平台的排版和发布要求，支持导出检查结果。",
+      "actions": [
+        {
+          "id": "preflight",
+          "surface": "article-tools",
+          "name": {
+            "zh-CN": "四平台预检与排版",
+            "en": "Preflight & Format"
+          }
+        },
+        {
+          "id": "export-formatted",
+          "surface": "article-export",
+          "name": {
+            "zh-CN": "导出四平台排版稿",
+            "en": "Export Formatted Copy"
+          }
+        },
+        {
+          "id": "preflight-workspace",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "四平台排版预检工具",
+            "en": "Four-Platform Preflight Tool"
+          }
+        }
+      ],
+      "package": {
+        "size": 70068,
+        "sha256": "2ce67ec01134a4c9e780021613b1241a2d0b4beceda452f7ba72e40869f73cc0",
+        "path": "packages/huwen.platform-preflight/1.0.0/platform-preflight.zip"
+      }
+    },
+    {
+      "id": "huwen.social-card-studio",
+      "version": "1.0.0",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "小红书 / 微头条图卡工坊",
+        "en": "Social Card Studio (XHS & Weitoutiao)"
+      },
+      "description": "按「视觉风格 × 页面版式」矩阵把文章或灵感一键策划为小红书 3:4 / 1:1 或微头条 16:9 可编辑组图卡片，支持进卡片工坊精修与导出 PNG/HTML。",
+      "author": "狐文",
+      "category": "creation",
+      "surfaces": [
+        "workbench-page",
+        "article-tools"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "为小红书和微头条制作图卡，支持在狐文继续编辑。",
+      "actions": [
+        {
+          "id": "card-studio",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "小红书 / 微头条图卡工坊",
+            "en": "Social Card Studio"
+          }
+        },
+        {
+          "id": "article-to-cards",
+          "surface": "article-tools",
+          "name": {
+            "zh-CN": "文章一键拆图卡",
+            "en": "Article to Social Cards"
+          }
+        }
+      ],
+      "package": {
+        "size": 71202,
+        "sha256": "bc5ab37b7ab61384a61f4827025784b9e15f10e6ed151d252e11111412ed1b7f",
+        "path": "packages/huwen.social-card-studio/1.0.0/social-card-studio.zip"
+      }
+    },
+    {
+      "id": "huwen.external-sync-connector",
+      "version": "1.0.0",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "外部同步与图床连接器",
+        "en": "External Sync & Webhook Connector"
+      },
+      "description": "通过宿主白名单网络代理与托管密钥，将公众号、头条、微头条和小红书稿件一键推送到飞书、钉钉、企业微信群、Notion 或 GitHub 仓库/图床。",
+      "author": "狐文",
+      "category": "distribution",
+      "surfaces": [
+        "article-tools",
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "连接外部同步服务和图床，配置密钥由狐文托管。",
+      "actions": [
+        {
+          "id": "sync-article",
+          "surface": "article-tools",
+          "name": {
+            "zh-CN": "同步到外部平台",
+            "en": "Sync to External Target"
+          }
+        },
+        {
+          "id": "sync-hub",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "外部同步与图床中心",
+            "en": "External Sync & Asset Hub"
+          }
+        }
+      ],
+      "package": {
+        "size": 68868,
+        "sha256": "7e2c3234bb6af58ba7bd539f945a827fba96ffbf3e2e7a2bc4c113701e30dccf",
+        "path": "packages/huwen.external-sync-connector/1.0.0/external-sync-connector.zip"
+      }
+    },
+    {
+      "id": "huwen.wechat-account-exporter",
+      "version": "1.0.0",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "公众号对标号批量采集导出",
+        "en": "WeChat Account Batch Exporter"
+      },
+      "description": "基于公众平台后台登录态搜索对标公众号、分页拉取历史群发文章并批量抓取导出为 Markdown/JSON 或一键导入狐文草稿，避开搜狗反爬。",
+      "author": "狐文",
+      "category": "research",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "darwin-arm64",
+        "darwin-amd64",
+        "windows-amd64",
+        "windows-arm64",
+        "linux-amd64",
+        "linux-arm64"
+      ],
+      "changelog": "支持搜索公众号、采集历史文章并批量导出或导入狐文草稿。",
+      "actions": [
+        {
+          "id": "exporter",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "公众号批量采集导出",
+            "en": "WeChat Account Exporter"
+          }
+        }
+      ],
+      "package": {
+        "size": 30307888,
+        "sha256": "451bcb798778e766f4b698cbfdb6ee143730714846d97cfbf5fc3d63aa9593f5",
+        "path": "packages/huwen.wechat-account-exporter/1.0.0/wechat-account-exporter.zip"
+      }
+    },
+    {
+      "id": "huwen.social-viral-collector",
+      "version": "1.0.1",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "小红书 / 头条爆款与评论采集",
+        "en": "XHS & Toutiao Viral Collector"
+      },
+      "description": "独立 Go 采集器插件：抓取今日头条/微头条作者作品与热门评论、小红书关键词爆款笔记与评论区痛点，提供互动率与标题句式统计、AI 痛点拆解、CSV/JSON 导出及直建狐文草稿。",
+      "author": "狐文",
+      "category": "research",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "darwin-arm64",
+        "darwin-amd64",
+        "windows-amd64",
+        "windows-arm64",
+        "linux-amd64",
+        "linux-arm64"
+      ],
+      "changelog": "支持采集小红书和头条的作品及评论，查看互动统计并导出。",
+      "actions": [
+        {
+          "id": "collector",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "爆款与评论采集分析",
+            "en": "Viral & Comment Collector"
+          }
+        }
+      ],
+      "package": {
+        "size": 48966116,
+        "sha256": "b961f652eced7f8f4ed61cea43c406d5b178ef3f0d90ea6071406e0bf1809233",
+        "path": "packages/huwen.social-viral-collector/1.0.1/social-viral-collector.zip"
       }
     }
   ]
