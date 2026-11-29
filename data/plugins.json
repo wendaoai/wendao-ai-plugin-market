@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T23:00:42+08:00",
+  "updatedAt": "2026-11-29T19:17:10+08:00",
   "categories": [
     {
       "id": "ai",
@@ -207,46 +207,37 @@
       }
     },
     {
-      "id": "huwen.social-card-studio",
+      "id": "huwen.xhs-text-layout",
       "version": "1.0.0",
       "protocolVersion": 4,
       "name": {
-        "zh-CN": "小红书 / 微头条图卡工坊",
-        "en": "Social Card Studio (XHS & Weitoutiao)"
+        "zh-CN": "小红书长文排版",
+        "en": "RedNote Longform Layout"
       },
-      "description": "按「视觉风格 × 页面版式」矩阵把文章或灵感一键策划为小红书 3:4 / 1:1 或微头条 16:9 可编辑组图卡片，支持进卡片工坊精修与导出 PNG/HTML。",
-      "author": "狐文",
+      "description": "把 Markdown 长文自动排成小红书卡片。支持自定义封面与主题、插入本地图片、自动保存草稿，并通过狐文导出单页 PNG 或整组 ZIP。",
+      "author": "狐文 · Yutong Wu",
       "category": "creation",
       "surfaces": [
-        "workbench-page",
-        "article-tools"
+        "workbench-page"
+      ],
+      "actions": [
+        {
+          "id": "layout",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "小红书长文排版",
+            "en": "RedNote Longform Layout"
+          }
+        }
       ],
       "platforms": [
         "all"
       ],
-      "changelog": "为小红书和微头条制作图卡，支持在狐文继续编辑。",
-      "actions": [
-        {
-          "id": "card-studio",
-          "surface": "workbench-page",
-          "name": {
-            "zh-CN": "小红书 / 微头条图卡工坊",
-            "en": "Social Card Studio"
-          }
-        },
-        {
-          "id": "article-to-cards",
-          "surface": "article-tools",
-          "name": {
-            "zh-CN": "文章一键拆图卡",
-            "en": "Article to Social Cards"
-          }
-        }
-      ],
+      "changelog": "首发。支持 Markdown 自动分页、封面编辑、草稿恢复和 PNG / ZIP 导出。",
       "package": {
-        "size": 71202,
-        "sha256": "bc5ab37b7ab61384a61f4827025784b9e15f10e6ed151d252e11111412ed1b7f",
-        "path": "packages/huwen.social-card-studio/1.0.0/social-card-studio.zip"
+        "size": 75485,
+        "sha256": "4b7a0be50a47a466296c86f92c9dc7bbe9c903c53b59ec6c139d16b8aec54d6a",
+        "path": "packages/huwen.xhs-text-layout/1.0.0/xhs-text-layout.zip"
       }
     },
     {
