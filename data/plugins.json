@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T19:17:10+08:00",
+  "updatedAt": "2026-11-29T19:37:34+08:00",
   "categories": [
     {
       "id": "ai",
@@ -208,13 +208,13 @@
     },
     {
       "id": "huwen.xhs-text-layout",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "protocolVersion": 4,
       "name": {
         "zh-CN": "小红书长文排版",
         "en": "RedNote Longform Layout"
       },
-      "description": "把 Markdown 长文自动排成小红书卡片。支持自定义封面与主题、插入本地图片、自动保存草稿，并通过狐文导出单页 PNG 或整组 ZIP。",
+      "description": "原版三栏工作室。支持 Markdown 自动分页、自由画布、贴纸和手机预览。草稿由狐文保存，可导出单页 PNG 或整组 ZIP。",
       "author": "狐文 · Yutong Wu",
       "category": "creation",
       "surfaces": [
@@ -233,11 +233,11 @@
       "platforms": [
         "all"
       ],
-      "changelog": "首发。支持 Markdown 自动分页、封面编辑、草稿恢复和 PNG / ZIP 导出。",
+      "changelog": "接入原版长文与自由排版工作室，恢复原版三栏、可视主题与贴纸。升级时恢复 1.0.0 草稿及图片。",
       "package": {
-        "size": 75485,
-        "sha256": "4b7a0be50a47a466296c86f92c9dc7bbe9c903c53b59ec6c139d16b8aec54d6a",
-        "path": "packages/huwen.xhs-text-layout/1.0.0/xhs-text-layout.zip"
+        "size": 551778,
+        "sha256": "9bc00e612f396fb68e38593775cb42669253bc1088d0f17f413e2ad31145567b",
+        "path": "packages/huwen.xhs-text-layout/1.1.0/xhs-text-layout.zip"
       }
     },
     {
