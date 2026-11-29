@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T19:37:34+08:00",
+  "updatedAt": "2026-11-29T20:19:14+08:00",
   "categories": [
     {
       "id": "ai",
@@ -208,14 +208,14 @@
     },
     {
       "id": "huwen.xhs-text-layout",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "protocolVersion": 4,
       "name": {
         "zh-CN": "小红书长文排版",
         "en": "RedNote Longform Layout"
       },
-      "description": "原版三栏工作室。支持 Markdown 自动分页、自由画布、贴纸和手机预览。草稿由狐文保存，可导出单页 PNG 或整组 ZIP。",
-      "author": "狐文 · Yutong Wu",
+      "description": "Yutong Wu 的 MIT 开源项目，由狐文适配。支持 Markdown 自动分页、自由画布、贴纸和手机预览，可通过狐文下载中心导出 PNG 或 ZIP。",
+      "author": "Yutong Wu",
       "category": "creation",
       "surfaces": [
         "workbench-page"
@@ -233,11 +233,11 @@
       "platforms": [
         "all"
       ],
-      "changelog": "接入原版长文与自由排版工作室，恢复原版三栏、可视主题与贴纸。升级时恢复 1.0.0 草稿及图片。",
+      "changelog": "更新上游作者署名。支持在新版狐文中从插件页返回或重新加载前确认草稿已保存，保存失败时保留当前草稿供重试。",
       "package": {
-        "size": 551778,
-        "sha256": "9bc00e612f396fb68e38593775cb42669253bc1088d0f17f413e2ad31145567b",
-        "path": "packages/huwen.xhs-text-layout/1.1.0/xhs-text-layout.zip"
+        "size": 552034,
+        "sha256": "f579f6b4181942de39c1fd4d22cfbb378e0000273bc3c0721db414b55301f11b",
+        "path": "packages/huwen.xhs-text-layout/1.1.1/xhs-text-layout.zip"
       }
     },
     {
