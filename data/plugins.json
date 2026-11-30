@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T15:29:15+08:00",
+  "updatedAt": "2026-12-01T07:07:43+08:00",
   "categories": [
     {
       "id": "ai",
@@ -393,6 +393,40 @@
         "path": "packages/huwen.newsbing/1.0.0/newsbing.zip",
         "size": 12652,
         "sha256": "56adb32e51997997defa74465b3e4bf247309f79130cb8399fa8ce875c57b5ce"
+      }
+    },
+    {
+      "id": "huwen.newsbing",
+      "version": "1.0.1",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "NewsBing 资讯",
+        "en": "NewsBing"
+      },
+      "author": "狐文",
+      "category": "creation",
+      "description": "浏览 NewsBing 热榜及授权资讯、事件和日报，打开资讯快览、选材并与 AI 讨论选题。",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "actions": [
+        {
+          "id": "browse",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "NewsBing 资讯",
+            "en": "NewsBing"
+          }
+        }
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "修复旧版狐文的授权入口。点击「发起授权」可打开 NewsBing 密钥管理页，并在插件中查看后续配置步骤。",
+      "package": {
+        "path": "packages/huwen.newsbing/1.0.1/newsbing.zip",
+        "size": 13279,
+        "sha256": "1e5be7a36b8d212a1704cb59b51608a37dde2d1b87a812311bf400520f00776d"
       }
     }
   ]
