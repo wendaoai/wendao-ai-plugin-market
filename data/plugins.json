@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:19:14+08:00",
+  "updatedAt": "2026-11-30T15:29:15+08:00",
   "categories": [
     {
       "id": "ai",
@@ -359,6 +359,40 @@
         "size": 48966116,
         "sha256": "b961f652eced7f8f4ed61cea43c406d5b178ef3f0d90ea6071406e0bf1809233",
         "path": "packages/huwen.social-viral-collector/1.0.1/social-viral-collector.zip"
+      }
+    },
+    {
+      "id": "huwen.newsbing",
+      "version": "1.0.0",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "NewsBing 资讯",
+        "en": "NewsBing"
+      },
+      "author": "狐文",
+      "category": "creation",
+      "description": "浏览 NewsBing 热榜及授权资讯、事件和日报，打开资讯快览、选材并与 AI 讨论选题。",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "actions": [
+        {
+          "id": "browse",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "NewsBing 资讯",
+            "en": "NewsBing"
+          }
+        }
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "首次上架。热榜采用紧凑列表，点击标题可在弹框中阅读。授权资讯需要 NewsBing 只读密钥。",
+      "package": {
+        "path": "packages/huwen.newsbing/1.0.0/newsbing.zip",
+        "size": 12652,
+        "sha256": "56adb32e51997997defa74465b3e4bf247309f79130cb8399fa8ce875c57b5ce"
       }
     }
   ]
