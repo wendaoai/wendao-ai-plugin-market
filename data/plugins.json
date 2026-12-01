@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T12:55:06+08:00",
+  "updatedAt": "2026-12-01T15:33:26+08:00",
   "categories": [
     {
       "id": "ai",
@@ -41,13 +41,13 @@
   "plugins": [
     {
       "id": "huwen.codex-relay",
-      "version": "0.4.3",
+      "version": "0.4.6",
       "protocolVersion": 4,
       "name": {
         "zh-CN": "Codex授权登录",
         "en": "Codex Sign-In"
       },
-      "description": "内置 ChatGPT OAuth 直连 Codex 接口（无需安装 Codex CLI），将个人 ChatGPT 账号映射为本地 OpenAI 兼容中转服务，支持一键导入狐文 AI 服务。",
+      "description": "通过 ChatGPT 授权连接 Codex，无需安装 Codex CLI。授权后可自动同步文本和图片模型到狐文 AI 服务。",
       "author": "Huwen",
       "category": "ai",
       "surfaces": [
@@ -59,7 +59,7 @@
         "linux-amd64",
         "windows-arm64"
       ],
-      "changelog": "插件更名为 Codex授权登录。刷新模型时识别 Codex 账号目录返回的 GPT Image 型号，并继续提供 GPT Image 2 文生图和参考图编辑。",
+      "changelog": "授权成功后自动同步可用的文本和图片模型，保留已选默认模型。同步失败时可在插件内重试。自动同步需配合支持该功能的新版狐文。",
       "actions": [
         {
           "id": "manage",
@@ -71,9 +71,9 @@
         }
       ],
       "package": {
-        "size": 11331283,
-        "sha256": "d678fa2ad4d7fc92e168fb264b5b4163f1c85ca1a5ff3f4ce71e2c87aaa52ab8",
-        "path": "packages/huwen.codex-relay/0.4.3/codex-relay.zip"
+        "size": 11344620,
+        "sha256": "dfe14f737d1d347668e6a33dc8396ed92962819ba45b2b0575dfd882364b8662",
+        "path": "packages/huwen.codex-relay/0.4.6/codex-relay.zip"
       }
     },
     {
