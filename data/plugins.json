@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T12:10:37+08:00",
+  "updatedAt": "2026-12-01T12:55:06+08:00",
   "categories": [
     {
       "id": "ai",
@@ -41,11 +41,11 @@
   "plugins": [
     {
       "id": "huwen.codex-relay",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "protocolVersion": 4,
       "name": {
-        "zh-CN": "Codex 中转",
-        "en": "Codex Relay"
+        "zh-CN": "Codex授权登录",
+        "en": "Codex Sign-In"
       },
       "description": "内置 ChatGPT OAuth 直连 Codex 接口（无需安装 Codex CLI），将个人 ChatGPT 账号映射为本地 OpenAI 兼容中转服务，支持一键导入狐文 AI 服务。",
       "author": "Huwen",
@@ -59,94 +59,21 @@
         "linux-amd64",
         "windows-arm64"
       ],
-      "changelog": "新增 GPT Image 2 文生图和参考图编辑。支持图片模型导入的狐文版本可一键导入，旧版可在 AI 服务中手动添加 gpt-image-2。",
+      "changelog": "插件更名为 Codex授权登录。刷新模型时识别 Codex 账号目录返回的 GPT Image 型号，并继续提供 GPT Image 2 文生图和参考图编辑。",
       "actions": [
         {
           "id": "manage",
           "surface": "workbench-page",
           "name": {
-            "zh-CN": "Codex 中转",
-            "en": "Codex Relay"
+            "zh-CN": "Codex授权登录",
+            "en": "Codex Sign-In"
           }
         }
       ],
       "package": {
-        "size": 11329433,
-        "sha256": "5e480ad560acfbddd7bcc80b54315b291d620d3831234e930a7073d56bc57d5c",
-        "path": "packages/huwen.codex-relay/0.4.2/codex-relay.zip"
-      }
-    },
-    {
-      "id": "huwen.codex-relay",
-      "version": "0.4.1",
-      "protocolVersion": 4,
-      "name": {
-        "zh-CN": "Codex 中转",
-        "en": "Codex Relay"
-      },
-      "description": "内置 ChatGPT OAuth 直连 Codex 接口（无需安装 Codex CLI），将个人 ChatGPT 账号映射为本地 OpenAI 兼容中转服务，支持一键导入狐文 AI 服务。",
-      "author": "Huwen",
-      "category": "ai",
-      "surfaces": [
-        "workbench-page"
-      ],
-      "platforms": [
-        "darwin-arm64",
-        "windows-amd64",
-        "linux-amd64",
-        "windows-arm64"
-      ],
-      "changelog": "修复 Windows 下 Codex 中转读取手动系统代理的问题。登录未完成时，插件会提示原因，并提供重试入口。",
-      "actions": [
-        {
-          "id": "manage",
-          "surface": "workbench-page",
-          "name": {
-            "zh-CN": "Codex 中转",
-            "en": "Codex Relay"
-          }
-        }
-      ],
-      "package": {
-        "size": 11258303,
-        "sha256": "d88acf28fd0183751dc25b4b55a22f6ab6dbba1e24f4e76e8e1c8517ead8bace",
-        "path": "packages/huwen.codex-relay/0.4.1/codex-relay.zip"
-      }
-    },
-    {
-      "id": "huwen.codex-relay",
-      "version": "0.4.0",
-      "protocolVersion": 4,
-      "name": {
-        "zh-CN": "Codex 中转",
-        "en": "Codex Relay"
-      },
-      "description": "内置 ChatGPT OAuth 直连 Codex 接口（无需安装 Codex CLI），将个人 ChatGPT 账号映射为本地 OpenAI 兼容中转服务，支持一键导入狐文 AI 服务。",
-      "author": "Huwen",
-      "category": "ai",
-      "surfaces": [
-        "workbench-page"
-      ],
-      "platforms": [
-        "darwin-arm64",
-        "windows-amd64",
-        "linux-amd64"
-      ],
-      "changelog": "使用 ChatGPT 登录连接 Codex，并可将本地 OpenAI 兼容服务导入狐文。",
-      "actions": [
-        {
-          "id": "manage",
-          "surface": "workbench-page",
-          "name": {
-            "zh-CN": "Codex 中转",
-            "en": "Codex Relay"
-          }
-        }
-      ],
-      "package": {
-        "size": 8580029,
-        "sha256": "c81b802607cb6152c414ca7a85af289c64bfdda19b005a3fa18bdf6904a1033c",
-        "path": "packages/huwen.codex-relay/0.4.0/codex-relay.zip"
+        "size": 11331283,
+        "sha256": "d678fa2ad4d7fc92e168fb264b5b4163f1c85ca1a5ff3f4ce71e2c87aaa52ab8",
+        "path": "packages/huwen.codex-relay/0.4.3/codex-relay.zip"
       }
     },
     {
