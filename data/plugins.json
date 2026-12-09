@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T15:33:26+08:00",
+  "updatedAt": "2026-12-09T15:30:21+08:00",
   "categories": [
     {
       "id": "ai",
@@ -428,6 +428,40 @@
         "path": "packages/huwen.newsbing/1.0.1/newsbing.zip",
         "size": 13279,
         "sha256": "1e5be7a36b8d212a1704cb59b51608a37dde2d1b87a812311bf400520f00776d"
+      }
+    },
+    {
+      "id": "huwen.agnes-relay",
+      "version": "0.1.4",
+      "minHostVersion": "0.0.252",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "Agnes 免费模型渠道",
+        "en": "Agnes Free Models"
+      },
+      "description": "通过 Agnes 中国站接入限时免费的 Flash 文本和生图模型。包含 API Key 配置教程和一键导入。",
+      "author": "Huwen",
+      "category": "ai",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "darwin-arm64",
+        "darwin-amd64",
+        "windows-amd64",
+        "linux-amd64"
+      ],
+      "changelog": "接入 Agnes 中国站的限时免费 Flash 文本与生图模型。提供 API Key 校验、一键导入和接入教程，界面跟随狐文主题。",
+      "actions": [
+        {
+          "id": "manage",
+          "surface": "workbench-page"
+        }
+      ],
+      "package": {
+        "size": 11419600,
+        "sha256": "abf3cf28c571d905bd392df54c9e7c66197022734f1679c57e6455c4b7c8c432",
+        "path": "packages/huwen.agnes-relay/0.1.4/agnes-free-models-0.1.4.zip"
       }
     }
   ]
