@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:30:21+08:00",
+  "updatedAt": "2026-12-11T14:17:22+08:00",
   "categories": [
     {
       "id": "ai",
@@ -35,6 +35,13 @@
       "name": {
         "zh-CN": "内容研究",
         "en": "Content Research"
+      }
+    },
+    {
+      "id": "utilities",
+      "name": {
+        "zh-CN": "实用工具",
+        "en": "Utilities"
       }
     }
   ],
@@ -462,6 +469,31 @@
         "size": 11419600,
         "sha256": "abf3cf28c571d905bd392df54c9e7c66197022734f1679c57e6455c4b7c8c432",
         "path": "packages/huwen.agnes-relay/0.1.4/agnes-free-models-0.1.4.zip"
+      }
+    },
+    {
+      "id": "huwen-startup-cinema-pack",
+      "version": "1.0.0",
+      "minHostVersion": "0.0.255",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "炫酷启动动画包",
+        "en": "Startup Cinema Pack"
+      },
+      "description": "为狐文添加 20 款启动动画。启用后可指定一款播放，也可在每次启动时随机播放。",
+      "author": "狐文",
+      "category": "utilities",
+      "surfaces": [
+        "startup-animations"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "新增 20 款启动动画。启用后可在外观设置中预览、指定播放或加入随机池。",
+      "package": {
+        "size": 11791,
+        "sha256": "cc3ad8f9fba5946c9d3e39b9ae6dfb33edcfeb392fa7f4b3cb16367bd45cc745",
+        "path": "packages/huwen-startup-cinema-pack/1.0.0/huwen-startup-cinema-pack.zip"
       }
     }
   ]
