@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:17:22+08:00",
+  "updatedAt": "2026-12-11T14:20:36+08:00",
   "categories": [
     {
       "id": "ai",
@@ -42,6 +42,13 @@
       "name": {
         "zh-CN": "实用工具",
         "en": "Utilities"
+      }
+    },
+    {
+      "id": "appearance",
+      "name": {
+        "zh-CN": "外观主题",
+        "en": "Appearance Themes"
       }
     }
   ],
@@ -494,6 +501,31 @@
         "size": 11791,
         "sha256": "cc3ad8f9fba5946c9d3e39b9ae6dfb33edcfeb392fa7f4b3cb16367bd45cc745",
         "path": "packages/huwen-startup-cinema-pack/1.0.0/huwen-startup-cinema-pack.zip"
+      }
+    },
+    {
+      "id": "huwen-ember-paper-themes",
+      "version": "1.0.0",
+      "minHostVersion": "0.0.255",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "暖炭与暖纸主题包",
+        "en": "Ember & Paper Theme Pack"
+      },
+      "description": "为狐文工作台新增暖炭微光深色主题和暖纸晨光浅色主题。两款配色覆盖工作台、弹框、首页与启动画面。",
+      "author": "狐文",
+      "category": "appearance",
+      "surfaces": [
+        "theme"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "首次发布。安装并启用后，可在「设置 → 外观」或顶栏主题切换器选择暖炭微光和暖纸晨光。",
+      "package": {
+        "size": 5063,
+        "sha256": "69c815bcefe5d8f10a5f14379231109a7964398cc7ea25fc1b999dbd070d8e26",
+        "path": "packages/huwen-ember-paper-themes/1.0.0/huwen-ember-paper-themes-1.0.0.zip"
       }
     }
   ]
