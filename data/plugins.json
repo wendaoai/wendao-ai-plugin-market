@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:20:36+08:00",
+  "updatedAt": "2026-12-12T12:05:07+08:00",
   "categories": [
     {
       "id": "ai",
@@ -526,6 +526,41 @@
         "size": 5063,
         "sha256": "69c815bcefe5d8f10a5f14379231109a7964398cc7ea25fc1b999dbd070d8e26",
         "path": "packages/huwen-ember-paper-themes/1.0.0/huwen-ember-paper-themes-1.0.0.zip"
+      }
+    },
+    {
+      "id": "huwen.yuanbao-search",
+      "version": "1.0.0",
+      "minHostVersion": "0.0.255",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "腾讯云元宝搜索",
+        "en": "Tencent Cloud Yuanbao Search"
+      },
+      "description": "把腾讯云元宝接入狐文联网搜索，支持通用版和旗舰版。",
+      "author": "狐文",
+      "category": "creation",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "actions": [
+        {
+          "id": "configure",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "配置元宝搜索",
+            "en": "Configure Yuanbao Search"
+          }
+        }
+      ],
+      "changelog": "首次发布。支持腾讯云元宝搜索通用版和旗舰版，可验证密钥、测试连接并设为默认联网搜索来源，也可在创作时按任务选择。",
+      "package": {
+        "size": 898,
+        "sha256": "27d04939fa2692eb1ee6efbbf8d1fd6dba0f080c970c3e45e5712ee6f0581545",
+        "path": "packages/huwen.yuanbao-search/1.0.0/yuanbao-search-1.0.0.zip"
       }
     }
   ]
