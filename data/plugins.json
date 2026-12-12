@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:05:07+08:00",
+  "updatedAt": "2026-12-12T12:09:23+08:00",
   "categories": [
     {
       "id": "ai",
@@ -561,6 +561,31 @@
         "size": 898,
         "sha256": "27d04939fa2692eb1ee6efbbf8d1fd6dba0f080c970c3e45e5712ee6f0581545",
         "path": "packages/huwen.yuanbao-search/1.0.0/yuanbao-search-1.0.0.zip"
+      }
+    },
+    {
+      "id": "huwen-nebula-themes",
+      "version": "1.0.0",
+      "minHostVersion": "0.0.255",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "星云双主题包",
+        "en": "Nebula Theme Pack"
+      },
+      "author": "狐文",
+      "category": "appearance",
+      "description": "包含星云深色和星云浅色两款主题。深色以夜蓝为底，搭配冰蓝和淡紫。浅色以白色为底，搭配靛蓝和紫罗兰色。",
+      "surfaces": [
+        "theme"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "首次发布。安装并启用后，可在「设置 → 外观」切换星云深色和星云浅色。",
+      "package": {
+        "size": 5202,
+        "sha256": "df46c25ab23add0f255cbdb053e8bcb7c7ad8f3336d18680eecc89895fd2cafa",
+        "path": "packages/huwen-nebula-themes/1.0.0/huwen-nebula-themes-1.0.0.zip"
       }
     }
   ]
