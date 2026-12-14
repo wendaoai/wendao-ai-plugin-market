@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:09:23+08:00",
+  "updatedAt": "2026-12-14T22:05:04+08:00",
   "categories": [
     {
       "id": "ai",
@@ -296,84 +296,6 @@
         "size": 68868,
         "sha256": "7e2c3234bb6af58ba7bd539f945a827fba96ffbf3e2e7a2bc4c113701e30dccf",
         "path": "packages/huwen.external-sync-connector/1.0.0/external-sync-connector.zip"
-      }
-    },
-    {
-      "id": "huwen.wechat-account-exporter",
-      "version": "1.0.0",
-      "protocolVersion": 4,
-      "name": {
-        "zh-CN": "公众号对标号批量采集导出",
-        "en": "WeChat Account Batch Exporter"
-      },
-      "description": "基于公众平台后台登录态搜索对标公众号、分页拉取历史群发文章并批量抓取导出为 Markdown/JSON 或一键导入狐文草稿，避开搜狗反爬。",
-      "author": "狐文",
-      "category": "research",
-      "surfaces": [
-        "workbench-page"
-      ],
-      "platforms": [
-        "darwin-arm64",
-        "darwin-amd64",
-        "windows-amd64",
-        "windows-arm64",
-        "linux-amd64",
-        "linux-arm64"
-      ],
-      "changelog": "支持搜索公众号、采集历史文章并批量导出或导入狐文草稿。",
-      "actions": [
-        {
-          "id": "exporter",
-          "surface": "workbench-page",
-          "name": {
-            "zh-CN": "公众号批量采集导出",
-            "en": "WeChat Account Exporter"
-          }
-        }
-      ],
-      "package": {
-        "size": 30307888,
-        "sha256": "451bcb798778e766f4b698cbfdb6ee143730714846d97cfbf5fc3d63aa9593f5",
-        "path": "packages/huwen.wechat-account-exporter/1.0.0/wechat-account-exporter.zip"
-      }
-    },
-    {
-      "id": "huwen.social-viral-collector",
-      "version": "1.0.1",
-      "protocolVersion": 4,
-      "name": {
-        "zh-CN": "小红书 / 头条爆款与评论采集",
-        "en": "XHS & Toutiao Viral Collector"
-      },
-      "description": "独立 Go 采集器插件：抓取今日头条/微头条作者作品与热门评论、小红书关键词爆款笔记与评论区痛点，提供互动率与标题句式统计、AI 痛点拆解、CSV/JSON 导出及直建狐文草稿。",
-      "author": "狐文",
-      "category": "research",
-      "surfaces": [
-        "workbench-page"
-      ],
-      "platforms": [
-        "darwin-arm64",
-        "darwin-amd64",
-        "windows-amd64",
-        "windows-arm64",
-        "linux-amd64",
-        "linux-arm64"
-      ],
-      "changelog": "支持采集小红书和头条的作品及评论，查看互动统计并导出。",
-      "actions": [
-        {
-          "id": "collector",
-          "surface": "workbench-page",
-          "name": {
-            "zh-CN": "爆款与评论采集分析",
-            "en": "Viral & Comment Collector"
-          }
-        }
-      ],
-      "package": {
-        "size": 48966116,
-        "sha256": "b961f652eced7f8f4ed61cea43c406d5b178ef3f0d90ea6071406e0bf1809233",
-        "path": "packages/huwen.social-viral-collector/1.0.1/social-viral-collector.zip"
       }
     },
     {
