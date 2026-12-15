@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:52:52+08:00",
+  "updatedAt": "2026-12-15T22:21:38+08:00",
   "categories": [
     {
       "id": "ai",
@@ -644,6 +644,37 @@
         "size": 5202,
         "sha256": "df46c25ab23add0f255cbdb053e8bcb7c7ad8f3336d18680eecc89895fd2cafa",
         "path": "packages/huwen-nebula-themes/1.0.0/huwen-nebula-themes-1.0.0.zip"
+      }
+    },
+    {
+      "id": "huwen.qiniu-free-models",
+      "version": "0.3.5",
+      "minHostVersion": "0.0.263",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "七牛云模型",
+        "en": "Qiniu Cloud Models"
+      },
+      "author": "Huwen",
+      "category": "ai",
+      "description": "通过邀请码注册七牛云，在狐文配置 API 密钥、浏览模型广场，并按天或小时查询用量。",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "actions": [
+        {
+          "id": "setup",
+          "surface": "workbench-page"
+        }
+      ],
+      "changelog": "首次上架。支持七牛云邀请注册、模型浏览与用量查询。需要狐文 0.0.263 或以上版本。",
+      "package": {
+        "size": 29157,
+        "sha256": "a6a78dd444b8bd0313113d76e49f9c8c8559b8627da61f723c3991ea85a4ef21",
+        "path": "packages/huwen.qiniu-free-models/0.3.5/qiniu-models-0.3.5.zip"
       }
     }
   ]
