@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T22:21:38+08:00",
+  "updatedAt": "2026-12-16T15:52:59+08:00",
   "categories": [
     {
       "id": "ai",
@@ -644,6 +644,37 @@
         "size": 5202,
         "sha256": "df46c25ab23add0f255cbdb053e8bcb7c7ad8f3336d18680eecc89895fd2cafa",
         "path": "packages/huwen-nebula-themes/1.0.0/huwen-nebula-themes-1.0.0.zip"
+      }
+    },
+    {
+      "id": "huwen.qiniu-free-models",
+      "version": "0.3.11",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "七牛云模型",
+        "en": "Qiniu Cloud Models"
+      },
+      "author": "Huwen",
+      "category": "ai",
+      "description": "在插件内按教程注册七牛云账号并配置 API Key，即可在狐文直接使用；支持浏览模型广场、查看推荐模型、自由启停模型及查询用量。",
+      "minHostVersion": "0.0.264",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "actions": [
+        {
+          "id": "setup",
+          "surface": "workbench-page"
+        }
+      ],
+      "changelog": "修复可灵 Image 4.0 因不支持公众号封面宽高比而返回 HTTP 400 的问题，生成时自动换算为模型支持的画幅。",
+      "package": {
+        "size": 116691,
+        "sha256": "b0a4328d490c99828cb5f4dfcbf3d7001ea96a78beddc07c6ed1f84f42d8c872",
+        "path": "packages/huwen.qiniu-free-models/0.3.11/qiniu-free-models-0.3.11.zip"
       }
     },
     {
