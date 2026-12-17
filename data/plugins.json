@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:52:59+08:00",
+  "updatedAt": "2026-12-17T09:29:00+08:00",
   "categories": [
     {
       "id": "ai",
@@ -644,6 +644,37 @@
         "size": 5202,
         "sha256": "df46c25ab23add0f255cbdb053e8bcb7c7ad8f3336d18680eecc89895fd2cafa",
         "path": "packages/huwen-nebula-themes/1.0.0/huwen-nebula-themes-1.0.0.zip"
+      }
+    },
+    {
+      "id": "huwen.qiniu-free-models",
+      "version": "0.3.12",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "七牛云模型",
+        "en": "Qiniu Cloud Models"
+      },
+      "author": "Huwen",
+      "category": "ai",
+      "description": "在插件内按教程注册七牛云账号并配置 API Key，即可在狐文直接使用；支持浏览模型广场、查看推荐模型、自由启停模型及查询用量。",
+      "minHostVersion": "0.0.264",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "actions": [
+        {
+          "id": "setup",
+          "surface": "workbench-page"
+        }
+      ],
+      "changelog": "模型广场新增中英双语省钱指南，说明 300 万 Token 体验包仅抵扣对话推理，生图和视频直接扣余额。支持一键筛选文本模型，并记住提示卡片的关闭状态。",
+      "package": {
+        "size": 119240,
+        "sha256": "7f4bc57f2844e9edd76ff8a2223c4f5c95481a912160d3f9e88d6e6c064ecefc",
+        "path": "packages/huwen.qiniu-free-models/0.3.12/qiniu-free-models-0.3.12.zip"
       }
     },
     {
