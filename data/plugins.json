@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T16:55:55+08:00",
+  "updatedAt": "2026-12-24T17:42:33+08:00",
   "categories": [
     {
       "id": "ai",
@@ -53,6 +53,40 @@
     }
   ],
   "plugins": [
+    {
+      "id": "huwen.dots-relay",
+      "version": "0.1.1",
+      "minHostVersion": "0.0.252",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "Dots 免费模型渠道",
+        "en": "Dots Free Models"
+      },
+      "description": "通过小红书 Dots API 开放平台接入当前免费体验的 dots3-note-prev 多模态模型（512K 上下文）。支持多密钥池调度、用量统计与一键导入狐文。",
+      "author": "Huwen",
+      "category": "ai",
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "darwin-arm64",
+        "darwin-amd64",
+        "windows-amd64",
+        "linux-amd64"
+      ],
+      "changelog": "修复 WebKit 下「密钥池与调度」的密钥行错位，密钥状态和行内操作恢复到表头下方。",
+      "actions": [
+        {
+          "id": "manage",
+          "surface": "workbench-page"
+        }
+      ],
+      "package": {
+        "size": 11602762,
+        "sha256": "a9086c1a06f3fd6bca2fb6db99e40fc8f816c8d80b15ac57b0dd569f6bb4f1de",
+        "path": "packages/huwen.dots-relay/0.1.1/dots-free-models-0.1.1.zip"
+      }
+    },
     {
       "id": "huwen.dots-relay",
       "version": "0.1.0",
