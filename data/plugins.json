@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T17:42:33+08:00",
+  "updatedAt": "2026-12-27T11:59:30+08:00",
   "categories": [
     {
       "id": "ai",
@@ -54,6 +54,46 @@
   ],
   "plugins": [
     {
+      "id": "huwen.openrouter-free-models",
+      "version": "0.2.2",
+      "minHostVersion": "0.0.268",
+      "protocolVersion": 4,
+      "name": {
+        "zh-CN": "OpenRouter 免费模型",
+        "en": "OpenRouter Free Models"
+      },
+      "description": "聚合 OpenRouter 官方免费对话模型，支持浏览免费与全部模型目录、托管 API Key 并自由启停模型。",
+      "author": "Huwen",
+      "category": "ai",
+      "tags": [
+        "openrouter",
+        "openai",
+        "free-models"
+      ],
+      "surfaces": [
+        "workbench-page"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "changelog": "首次发布。支持浏览 OpenRouter 免费与全部对话模型目录，保存 API Key 前先校验凭证，并可按模型自由启停同步到狐文。",
+      "actions": [
+        {
+          "id": "open",
+          "surface": "workbench-page",
+          "name": {
+            "zh-CN": "OpenRouter 免费模型",
+            "en": "OpenRouter Free Models"
+          }
+        }
+      ],
+      "package": {
+        "size": 117447,
+        "sha256": "96a0081aad950adbc9c35d6903efea498cf1435a100b3c8bc7e9b6f87d1cd1fe",
+        "path": "packages/huwen.openrouter-free-models/0.2.2/openrouter-free-models-0.2.2.zip"
+      }
+    },
+    {
       "id": "huwen.dots-relay",
       "version": "0.1.1",
       "minHostVersion": "0.0.252",
@@ -85,7 +125,13 @@
         "size": 11602762,
         "sha256": "a9086c1a06f3fd6bca2fb6db99e40fc8f816c8d80b15ac57b0dd569f6bb4f1de",
         "path": "packages/huwen.dots-relay/0.1.1/dots-free-models-0.1.1.zip"
-      }
+      },
+      "tags": [
+        "dots",
+        "xiaohongshu",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen.dots-relay",
@@ -119,7 +165,13 @@
         "size": 11602771,
         "sha256": "998a26af3d8c5cf5f7e135143704442524963cbb2c3f1ce37aeec187d68eed57",
         "path": "packages/huwen.dots-relay/0.1.0/dots-free-models-0.1.0.zip"
-      }
+      },
+      "tags": [
+        "dots",
+        "xiaohongshu",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen.codex-relay",
@@ -466,7 +518,13 @@
         "size": 11653165,
         "sha256": "2ed2de4128cd38ebad6766819159f1f848e67168c505be18f196101472cbbfef",
         "path": "packages/huwen.agnes-relay/0.1.7/agnes-free-models-china-0.1.7.zip"
-      }
+      },
+      "tags": [
+        "agnes",
+        "flash",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen.agnes-relay-international",
@@ -534,7 +592,13 @@
         "size": 11653090,
         "sha256": "3f009ba20a203e185b1a2a9accbb4108d2a6533290f366ebd97c874a6230b243",
         "path": "packages/huwen.agnes-relay/0.1.6/agnes-free-models-china-0.1.6.zip"
-      }
+      },
+      "tags": [
+        "agnes",
+        "flash",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen.agnes-relay-international",
@@ -602,7 +666,13 @@
         "size": 11419600,
         "sha256": "abf3cf28c571d905bd392df54c9e7c66197022734f1679c57e6455c4b7c8c432",
         "path": "packages/huwen.agnes-relay/0.1.4/agnes-free-models-0.1.4.zip"
-      }
+      },
+      "tags": [
+        "agnes",
+        "flash",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen-startup-cinema-pack",
@@ -743,7 +813,12 @@
         "size": 119240,
         "sha256": "7f4bc57f2844e9edd76ff8a2223c4f5c95481a912160d3f9e88d6e6c064ecefc",
         "path": "packages/huwen.qiniu-free-models/0.3.12/qiniu-free-models-0.3.12.zip"
-      }
+      },
+      "tags": [
+        "qiniu",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen.qiniu-free-models",
@@ -774,7 +849,12 @@
         "size": 116691,
         "sha256": "b0a4328d490c99828cb5f4dfcbf3d7001ea96a78beddc07c6ed1f84f42d8c872",
         "path": "packages/huwen.qiniu-free-models/0.3.11/qiniu-free-models-0.3.11.zip"
-      }
+      },
+      "tags": [
+        "qiniu",
+        "openai",
+        "free-models"
+      ]
     },
     {
       "id": "huwen.qiniu-free-models",
@@ -805,7 +885,12 @@
         "size": 29157,
         "sha256": "a6a78dd444b8bd0313113d76e49f9c8c8559b8627da61f723c3991ea85a4ef21",
         "path": "packages/huwen.qiniu-free-models/0.3.5/qiniu-models-0.3.5.zip"
-      }
+      },
+      "tags": [
+        "qiniu",
+        "openai",
+        "free-models"
+      ]
     }
   ]
 }
