@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T11:59:30+08:00",
+  "updatedAt": "2026-12-28T20:02:02+08:00",
   "categories": [
     {
       "id": "ai",
@@ -891,6 +891,68 @@
         "openai",
         "free-models"
       ]
+    },
+    {
+      "id": "huwen.parallel-search",
+      "version": "0.1.0",
+      "protocolVersion": 4,
+      "minHostVersion": "0.0.279",
+      "name": {
+        "zh-CN": "Parallel 搜索",
+        "en": "Parallel Search"
+      },
+      "description": "将 Parallel 免 Key 公共 MCP 搜索接入狐文联网搜索，受服务方限额与条款约束。",
+      "author": "狐文",
+      "category": "creation",
+      "tags": [
+        "search",
+        "parallel",
+        "web-search"
+      ],
+      "surfaces": [
+        "web-search"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "actions": [],
+      "changelog": "首版接入狐文联网搜索。启用后可在联网搜索设置中选用。",
+      "package": {
+        "path": "packages/huwen.parallel-search/0.1.0/parallel-search-0.1.0.zip",
+        "size": 674,
+        "sha256": "e75d27ac44b7f1399da200937865d12a33dd95307ec0a1a24f586dd612d92d40"
+      }
+    },
+    {
+      "id": "huwen.keenable-search",
+      "version": "0.1.0",
+      "protocolVersion": 4,
+      "minHostVersion": "0.0.279",
+      "name": {
+        "zh-CN": "Keenable 搜索",
+        "en": "Keenable Search"
+      },
+      "description": "将 Keenable 免 Key 公共搜索接入狐文联网搜索，按 IP 共享每秒/每小时与 30 天预算。",
+      "author": "狐文",
+      "category": "creation",
+      "tags": [
+        "search",
+        "keenable",
+        "web-search"
+      ],
+      "surfaces": [
+        "web-search"
+      ],
+      "platforms": [
+        "all"
+      ],
+      "actions": [],
+      "changelog": "首版接入狐文联网搜索。启用后可在联网搜索设置中选用。",
+      "package": {
+        "path": "packages/huwen.keenable-search/0.1.0/keenable-search-0.1.0.zip",
+        "size": 766,
+        "sha256": "ad93e96fe89363648e9b83ed604de5d350f1b6daa8ab1ddaa3d299e6c8bdb019"
+      }
     }
   ]
 }
